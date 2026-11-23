@@ -19,7 +19,7 @@ For engineers and machine shops: turn STEP and IGES parts into GLB previews and 
 
 ## Price and trial
 
-- $179, a one-time purchase. No subscription needed. Prices: https://www.contenta-software.com/3dcadconverter/buy.php
+- $179 to buy once, or subscribe. Prices: https://www.contenta-software.com/3dcadconverter/buy.php
 - The free trial has no end date: the first 10 conversions per PC come out at full quality (plus a newsletter bonus); after that STEP/IGES/BREP to a mesh is meshed at draft quality and every export carries a trial note. `cadconvert status` shows how many full-quality conversions are left. Nothing stops working; a licence removes the limits.
 - After buying, the licence key arrives by email. Enter it in 3D CAD Converter's Register page, or run
   `cadconvert register <email> <key>` in a terminal. The key does not need to go through the chat.
