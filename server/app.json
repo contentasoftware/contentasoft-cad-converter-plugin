@@ -23,6 +23,10 @@
     "batch_convert_cad",
     "get_bom",
     "render_model",
+    "bake_environment",
+    "bake_impostor",
+    "bake_pbr",
+    "bake_ao",
     "register_license"
   ]
 }
